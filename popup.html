@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;600;700;800&family=DM+Sans:ital,wght@0,300;0,400;0,500;1,300&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <title>Story Tool - Facebook Stealth Mode</title>
+</head>
+<body>
+
+  <div class="noise"></div>
+
+  <!-- Header -->
+<div class="header">
+  <img src="icons/icon32.png" alt="Logo" class="logo-icon-img">
+  <div class="header-text">
+    <div class="header-title">Story Tool</div>
+    <div class="header-sub">Facebook · Stealth Mode</div>
+  </div>
+</div>
+
+  <!-- Status row -->
+  <div class="status-row">
+    <div class="status-label">
+      <div class="status-dot" id="statusDot"></div>
+      <span id="statusText">Ẩn danh đang bật</span>
+    </div>
+    <label class="toggle">
+      <input type="checkbox" id="stealthToggle" checked>
+      <div class="toggle-track"></div>
+    </label>
+  </div>
+
+  <!-- Cards -->
+  <div class="body">
+
+    <div class="card">
+      <div class="card-header">
+        <div class="card-icon blue">⬇️</div>
+        <span class="card-title">Tải ảnh / video</span>
+      </div>
+      <div class="card-body">
+        <ul class="hint-list">
+          <li>Nút tải xuất hiện tự động ở mỗi story</li>
+          <li>Hỗ trợ cả ảnh và video HD</li>
+        </ul>
+        <button class="dl-btn" id="downloadCurrentBtn">
+           Tải story đang xem
+        </button>
+      </div>
+    </div>
+
+    <div class="card">
+      <div class="card-header">
+        <div class="card-icon pink">🛡️</div>
+        <span class="card-title">Chặn "đã xem"</span>
+      </div>
+      <div class="card-body">
+        <ul class="hint-list">
+          <li>Chặn mutation GraphQL gửi trạng thái</li>
+          <li>Hỗ trợ fetch, XHR và WebSocket</li>
+          <li>Hoạt động ngầm, không để lại dấu vết</li>
+        </ul>
+      </div>
+    </div>
+
+  </div>
+
+  <!-- Footer -->
+  <div class="footer">
+    <span class="version-tag">v2.0.2</span>
+    <a class="author-link" href="https://www.facebook.com/dat.manucian" target="_blank">
+      <div class="author-avatar">Đ</div>
+      Đạt Manucian
+    </a>
+  </div>
+
+  <script src="popup.js"></script>
+</body>
+</html>
